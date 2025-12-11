@@ -1,0 +1,27 @@
+{
+  "name": "nestjs-backend-plugin",
+  "version": "1.0.0",
+  "description": "NestJS 백엔드 개발자를 위한 Claude Code 플러그인 - CRUD 생성, 마이그레이션, 테스트, 쿼리 최적화, Swagger 문서화, Guard/Interceptor 생성",
+  "author": {
+    "name": "Modu",
+    "url": "https://github.com/modu"
+  },
+  "homepage": "https://github.com/socar-inc/modu-claude-code-plugin",
+  "repository": "https://github.com/socar-inc/modu-claude-code-plugin",
+  "license": "MIT",
+  "keywords": [
+    "nestjs",
+    "backend",
+    "rest-api",
+    "typeorm",
+    "prisma",
+    "crud",
+    "testing",
+    "swagger",
+    "openapi"
+  ],
+  "dependencies": [
+    "anthropics/superpowers"
+  ],
+  "commands": "./commands/"
+}
