@@ -22,10 +22,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/socar-inc/modu-claude-code-plugin.git"
+    "url": "https://github.com/socar-tonic/modu-claude-code-plugin.git"
   },
-  "homepage": "https://github.com/socar-inc/modu-claude-code-plugin",
+  "homepage": "https://github.com/socar-tonic/modu-claude-code-plugin",
   "bugs": {
-    "url": "https://github.com/socar-inc/modu-claude-code-plugin/issues"
+    "url": "https://github.com/socar-tonic/modu-claude-code-plugin/issues"
   }
 }
